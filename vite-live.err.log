@@ -1,0 +1,816 @@
+[2m12:12:33 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: "category" is not a registered scale.
+[39m > Registry._get node_modules/chart.js/dist/chart.js:5096:18
+ > Registry.getScale node_modules/chart.js/dist/chart.js:5049:20
+ > node_modules/chart.js/dist/chart.js:5823:44
+ > each node_modules/chart.js/dist/chunks/helpers.dataset.js:92:19
+ > Chart.buildOrUpdateScales node_modules/chart.js/dist/chart.js:5810:8
+ > Chart._updateScales node_modules/chart.js/dist/chart.js:5962:13
+ > Chart.update node_modules/chart.js/dist/chart.js:5918:13
+ > Chart.<anonymous> node_modules/chart.js/dist/chart.js:5687:47
+ > Chart._doResize node_modules/chart.js/dist/chunks/helpers.dataset.js:602:15
+ > Chart._resize node_modules/chart.js/dist/chart.js:5776:21
+
+[2m12:12:33 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:12:34 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: "category" is not a registered scale.
+[39m > Registry._get node_modules/chart.js/dist/chart.js:5096:18
+ > Registry.getScale node_modules/chart.js/dist/chart.js:5049:20
+ > node_modules/chart.js/dist/chart.js:5823:44
+ > each node_modules/chart.js/dist/chunks/helpers.dataset.js:92:19
+ > Chart.buildOrUpdateScales node_modules/chart.js/dist/chart.js:5810:8
+ > Chart._updateScales node_modules/chart.js/dist/chart.js:5962:13
+ > Chart.update node_modules/chart.js/dist/chart.js:5918:13
+ > Chart.<anonymous> node_modules/chart.js/dist/chart.js:5687:47
+ > Chart._doResize node_modules/chart.js/dist/chunks/helpers.dataset.js:602:15
+ > Chart._resize node_modules/chart.js/dist/chart.js:5776:21
+
+[2m12:12:34 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:12:34 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: "arc" is not a registered element.
+[39m > Registry._get node_modules/chart.js/dist/chart.js:5096:18
+ > Registry.getElement node_modules/chart.js/dist/chart.js:5043:20
+ > Chart.buildOrUpdateControllers node_modules/chart.js/dist/chart.js:5894:46
+ > Chart.update node_modules/chart.js/dist/chart.js:5928:36
+ > Chart.<anonymous> node_modules/chart.js/dist/chart.js:5687:47
+ > Chart._doResize node_modules/chart.js/dist/chunks/helpers.dataset.js:602:15
+ > Chart._resize node_modules/chart.js/dist/chart.js:5776:21
+ > Chart.resize node_modules/chart.js/dist/chart.js:5747:17
+ > attached node_modules/chart.js/dist/chart.js:6311:17
+ > Chart.bindResponsiveEvents node_modules/chart.js/dist/chart.js:6323:12
+
+[2m12:12:34 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:12:34 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: Canvas is already in use. Chart with ID '0' must be destroyed before the canvas with ID '' can be reused.
+[39m > new Chart node_modules/chart.js/dist/chart.js:5653:18
+ > renderChart node_modules/react-chartjs-2/dist/index.js:84:27
+ > node_modules/react-chartjs-2/dist/index.js:148:8
+ > Object.react_stack_bottom_frame node_modules/react-dom/cjs/react-dom-client.development.js:25989:19
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > commitHookEffectListMount node_modules/react-dom/cjs/react-dom-client.development.js:13249:28
+ > commitHookPassiveMountEffects node_modules/react-dom/cjs/react-dom-client.development.js:13336:10
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15832:10
+ > recursivelyTraverseReconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15784:8
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15824:10
+
+[2m12:12:34 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:12:34 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: Canvas is already in use. Chart with ID '1' must be destroyed before the canvas with ID '' can be reused.
+[39m > new Chart node_modules/chart.js/dist/chart.js:5653:18
+ > renderChart node_modules/react-chartjs-2/dist/index.js:84:27
+ > node_modules/react-chartjs-2/dist/index.js:148:8
+ > Object.react_stack_bottom_frame node_modules/react-dom/cjs/react-dom-client.development.js:25989:19
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > commitHookEffectListMount node_modules/react-dom/cjs/react-dom-client.development.js:13249:28
+ > commitHookPassiveMountEffects node_modules/react-dom/cjs/react-dom-client.development.js:13336:10
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15832:10
+ > recursivelyTraverseReconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15784:8
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15824:10
+
+[2m12:12:34 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:12:34 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: Canvas is already in use. Chart with ID '2' must be destroyed before the canvas with ID '' can be reused.
+[39m > new Chart node_modules/chart.js/dist/chart.js:5653:18
+ > renderChart node_modules/react-chartjs-2/dist/index.js:84:27
+ > node_modules/react-chartjs-2/dist/index.js:148:8
+ > Object.react_stack_bottom_frame node_modules/react-dom/cjs/react-dom-client.development.js:25989:19
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > commitHookEffectListMount node_modules/react-dom/cjs/react-dom-client.development.js:13249:28
+ > commitHookPassiveMountEffects node_modules/react-dom/cjs/react-dom-client.development.js:13336:10
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15832:10
+ > recursivelyTraverseReconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15784:8
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15824:10
+
+[2m12:12:34 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:08 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: "category" is not a registered scale.
+[39m > Registry._get node_modules/chart.js/dist/chart.js:5096:18
+ > Registry.getScale node_modules/chart.js/dist/chart.js:5049:20
+ > node_modules/chart.js/dist/chart.js:5823:44
+ > each node_modules/chart.js/dist/chunks/helpers.dataset.js:92:19
+ > Chart.buildOrUpdateScales node_modules/chart.js/dist/chart.js:5810:8
+ > Chart._updateScales node_modules/chart.js/dist/chart.js:5962:13
+ > Chart.update node_modules/chart.js/dist/chart.js:5918:13
+ > Chart.<anonymous> node_modules/chart.js/dist/chart.js:5687:47
+ > Chart._doResize node_modules/chart.js/dist/chunks/helpers.dataset.js:602:15
+ > Chart._resize node_modules/chart.js/dist/chart.js:5776:21
+
+[2m12:48:08 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:08 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: "category" is not a registered scale.
+[39m > Registry._get node_modules/chart.js/dist/chart.js:5096:18
+ > Registry.getScale node_modules/chart.js/dist/chart.js:5049:20
+ > node_modules/chart.js/dist/chart.js:5823:44
+ > each node_modules/chart.js/dist/chunks/helpers.dataset.js:92:19
+ > Chart.buildOrUpdateScales node_modules/chart.js/dist/chart.js:5810:8
+ > Chart._updateScales node_modules/chart.js/dist/chart.js:5962:13
+ > Chart.update node_modules/chart.js/dist/chart.js:5918:13
+ > Chart.<anonymous> node_modules/chart.js/dist/chart.js:5687:47
+ > Chart._doResize node_modules/chart.js/dist/chunks/helpers.dataset.js:602:15
+ > Chart._resize node_modules/chart.js/dist/chart.js:5776:21
+
+[2m12:48:08 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:08 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: "arc" is not a registered element.
+[39m > Registry._get node_modules/chart.js/dist/chart.js:5096:18
+ > Registry.getElement node_modules/chart.js/dist/chart.js:5043:20
+ > Chart.buildOrUpdateControllers node_modules/chart.js/dist/chart.js:5894:46
+ > Chart.update node_modules/chart.js/dist/chart.js:5928:36
+ > Chart.<anonymous> node_modules/chart.js/dist/chart.js:5687:47
+ > Chart._doResize node_modules/chart.js/dist/chunks/helpers.dataset.js:602:15
+ > Chart._resize node_modules/chart.js/dist/chart.js:5776:21
+ > Chart.resize node_modules/chart.js/dist/chart.js:5747:17
+ > attached node_modules/chart.js/dist/chart.js:6311:17
+ > Chart.bindResponsiveEvents node_modules/chart.js/dist/chart.js:6323:12
+
+[2m12:48:08 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:08 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: Canvas is already in use. Chart with ID '0' must be destroyed before the canvas with ID '' can be reused.
+[39m > new Chart node_modules/chart.js/dist/chart.js:5653:18
+ > renderChart node_modules/react-chartjs-2/dist/index.js:84:27
+ > node_modules/react-chartjs-2/dist/index.js:148:8
+ > Object.react_stack_bottom_frame node_modules/react-dom/cjs/react-dom-client.development.js:25989:19
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > commitHookEffectListMount node_modules/react-dom/cjs/react-dom-client.development.js:13249:28
+ > commitHookPassiveMountEffects node_modules/react-dom/cjs/react-dom-client.development.js:13336:10
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15832:10
+ > recursivelyTraverseReconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15784:8
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15824:10
+
+[2m12:48:08 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:08 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: Canvas is already in use. Chart with ID '1' must be destroyed before the canvas with ID '' can be reused.
+[39m > new Chart node_modules/chart.js/dist/chart.js:5653:18
+ > renderChart node_modules/react-chartjs-2/dist/index.js:84:27
+ > node_modules/react-chartjs-2/dist/index.js:148:8
+ > Object.react_stack_bottom_frame node_modules/react-dom/cjs/react-dom-client.development.js:25989:19
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > commitHookEffectListMount node_modules/react-dom/cjs/react-dom-client.development.js:13249:28
+ > commitHookPassiveMountEffects node_modules/react-dom/cjs/react-dom-client.development.js:13336:10
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15832:10
+ > recursivelyTraverseReconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15784:8
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15824:10
+
+[2m12:48:08 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:08 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: Canvas is already in use. Chart with ID '2' must be destroyed before the canvas with ID '' can be reused.
+[39m > new Chart node_modules/chart.js/dist/chart.js:5653:18
+ > renderChart node_modules/react-chartjs-2/dist/index.js:84:27
+ > node_modules/react-chartjs-2/dist/index.js:148:8
+ > Object.react_stack_bottom_frame node_modules/react-dom/cjs/react-dom-client.development.js:25989:19
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > commitHookEffectListMount node_modules/react-dom/cjs/react-dom-client.development.js:13249:28
+ > commitHookPassiveMountEffects node_modules/react-dom/cjs/react-dom-client.development.js:13336:10
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15832:10
+ > recursivelyTraverseReconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15784:8
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15824:10
+
+[2m12:48:08 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:12 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: "category" is not a registered scale.
+[39m > Registry._get node_modules/chart.js/dist/chart.js:5096:18
+ > Registry.getScale node_modules/chart.js/dist/chart.js:5049:20
+ > node_modules/chart.js/dist/chart.js:5823:44
+ > each node_modules/chart.js/dist/chunks/helpers.dataset.js:92:19
+ > Chart.buildOrUpdateScales node_modules/chart.js/dist/chart.js:5810:8
+ > Chart._updateScales node_modules/chart.js/dist/chart.js:5962:13
+ > Chart.update node_modules/chart.js/dist/chart.js:5918:13
+ > Chart.<anonymous> node_modules/chart.js/dist/chart.js:5687:47
+ > Chart._doResize node_modules/chart.js/dist/chunks/helpers.dataset.js:602:15
+ > Chart._resize node_modules/chart.js/dist/chart.js:5776:21
+
+[2m12:48:12 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:12 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: "category" is not a registered scale.
+[39m > Registry._get node_modules/chart.js/dist/chart.js:5096:18
+ > Registry.getScale node_modules/chart.js/dist/chart.js:5049:20
+ > node_modules/chart.js/dist/chart.js:5823:44
+ > each node_modules/chart.js/dist/chunks/helpers.dataset.js:92:19
+ > Chart.buildOrUpdateScales node_modules/chart.js/dist/chart.js:5810:8
+ > Chart._updateScales node_modules/chart.js/dist/chart.js:5962:13
+ > Chart.update node_modules/chart.js/dist/chart.js:5918:13
+ > Chart.<anonymous> node_modules/chart.js/dist/chart.js:5687:47
+ > Chart._doResize node_modules/chart.js/dist/chunks/helpers.dataset.js:602:15
+ > Chart._resize node_modules/chart.js/dist/chart.js:5776:21
+
+[2m12:48:12 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:12 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: "arc" is not a registered element.
+[39m > Registry._get node_modules/chart.js/dist/chart.js:5096:18
+ > Registry.getElement node_modules/chart.js/dist/chart.js:5043:20
+ > Chart.buildOrUpdateControllers node_modules/chart.js/dist/chart.js:5894:46
+ > Chart.update node_modules/chart.js/dist/chart.js:5928:36
+ > Chart.<anonymous> node_modules/chart.js/dist/chart.js:5687:47
+ > Chart._doResize node_modules/chart.js/dist/chunks/helpers.dataset.js:602:15
+ > Chart._resize node_modules/chart.js/dist/chart.js:5776:21
+ > Chart.resize node_modules/chart.js/dist/chart.js:5747:17
+ > attached node_modules/chart.js/dist/chart.js:6311:17
+ > Chart.bindResponsiveEvents node_modules/chart.js/dist/chart.js:6323:12
+
+[2m12:48:12 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:12 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: Canvas is already in use. Chart with ID '0' must be destroyed before the canvas with ID '' can be reused.
+[39m > new Chart node_modules/chart.js/dist/chart.js:5653:18
+ > renderChart node_modules/react-chartjs-2/dist/index.js:84:27
+ > node_modules/react-chartjs-2/dist/index.js:148:8
+ > Object.react_stack_bottom_frame node_modules/react-dom/cjs/react-dom-client.development.js:25989:19
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > commitHookEffectListMount node_modules/react-dom/cjs/react-dom-client.development.js:13249:28
+ > commitHookPassiveMountEffects node_modules/react-dom/cjs/react-dom-client.development.js:13336:10
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15832:10
+ > recursivelyTraverseReconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15784:8
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15824:10
+
+[2m12:48:12 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:12 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: Canvas is already in use. Chart with ID '1' must be destroyed before the canvas with ID '' can be reused.
+[39m > new Chart node_modules/chart.js/dist/chart.js:5653:18
+ > renderChart node_modules/react-chartjs-2/dist/index.js:84:27
+ > node_modules/react-chartjs-2/dist/index.js:148:8
+ > Object.react_stack_bottom_frame node_modules/react-dom/cjs/react-dom-client.development.js:25989:19
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > commitHookEffectListMount node_modules/react-dom/cjs/react-dom-client.development.js:13249:28
+ > commitHookPassiveMountEffects node_modules/react-dom/cjs/react-dom-client.development.js:13336:10
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15832:10
+ > recursivelyTraverseReconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15784:8
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15824:10
+
+[2m12:48:12 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:12 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: Canvas is already in use. Chart with ID '2' must be destroyed before the canvas with ID '' can be reused.
+[39m > new Chart node_modules/chart.js/dist/chart.js:5653:18
+ > renderChart node_modules/react-chartjs-2/dist/index.js:84:27
+ > node_modules/react-chartjs-2/dist/index.js:148:8
+ > Object.react_stack_bottom_frame node_modules/react-dom/cjs/react-dom-client.development.js:25989:19
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > commitHookEffectListMount node_modules/react-dom/cjs/react-dom-client.development.js:13249:28
+ > commitHookPassiveMountEffects node_modules/react-dom/cjs/react-dom-client.development.js:13336:10
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15832:10
+ > recursivelyTraverseReconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15784:8
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15824:10
+
+[2m12:48:12 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:14 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: "category" is not a registered scale.
+[39m > Registry._get node_modules/chart.js/dist/chart.js:5096:18
+ > Registry.getScale node_modules/chart.js/dist/chart.js:5049:20
+ > node_modules/chart.js/dist/chart.js:5823:44
+ > each node_modules/chart.js/dist/chunks/helpers.dataset.js:92:19
+ > Chart.buildOrUpdateScales node_modules/chart.js/dist/chart.js:5810:8
+ > Chart._updateScales node_modules/chart.js/dist/chart.js:5962:13
+ > Chart.update node_modules/chart.js/dist/chart.js:5918:13
+ > Chart.<anonymous> node_modules/chart.js/dist/chart.js:5687:47
+ > Chart._doResize node_modules/chart.js/dist/chunks/helpers.dataset.js:602:15
+ > Chart._resize node_modules/chart.js/dist/chart.js:5776:21
+
+[2m12:48:14 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:14 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: "category" is not a registered scale.
+[39m > Registry._get node_modules/chart.js/dist/chart.js:5096:18
+ > Registry.getScale node_modules/chart.js/dist/chart.js:5049:20
+ > node_modules/chart.js/dist/chart.js:5823:44
+ > each node_modules/chart.js/dist/chunks/helpers.dataset.js:92:19
+ > Chart.buildOrUpdateScales node_modules/chart.js/dist/chart.js:5810:8
+ > Chart._updateScales node_modules/chart.js/dist/chart.js:5962:13
+ > Chart.update node_modules/chart.js/dist/chart.js:5918:13
+ > Chart.<anonymous> node_modules/chart.js/dist/chart.js:5687:47
+ > Chart._doResize node_modules/chart.js/dist/chunks/helpers.dataset.js:602:15
+ > Chart._resize node_modules/chart.js/dist/chart.js:5776:21
+
+[2m12:48:14 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:14 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: "arc" is not a registered element.
+[39m > Registry._get node_modules/chart.js/dist/chart.js:5096:18
+ > Registry.getElement node_modules/chart.js/dist/chart.js:5043:20
+ > Chart.buildOrUpdateControllers node_modules/chart.js/dist/chart.js:5894:46
+ > Chart.update node_modules/chart.js/dist/chart.js:5928:36
+ > Chart.<anonymous> node_modules/chart.js/dist/chart.js:5687:47
+ > Chart._doResize node_modules/chart.js/dist/chunks/helpers.dataset.js:602:15
+ > Chart._resize node_modules/chart.js/dist/chart.js:5776:21
+ > Chart.resize node_modules/chart.js/dist/chart.js:5747:17
+ > attached node_modules/chart.js/dist/chart.js:6311:17
+ > Chart.bindResponsiveEvents node_modules/chart.js/dist/chart.js:6323:12
+
+[2m12:48:14 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:14 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: Canvas is already in use. Chart with ID '0' must be destroyed before the canvas with ID '' can be reused.
+[39m > new Chart node_modules/chart.js/dist/chart.js:5653:18
+ > renderChart node_modules/react-chartjs-2/dist/index.js:84:27
+ > node_modules/react-chartjs-2/dist/index.js:148:8
+ > Object.react_stack_bottom_frame node_modules/react-dom/cjs/react-dom-client.development.js:25989:19
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > commitHookEffectListMount node_modules/react-dom/cjs/react-dom-client.development.js:13249:28
+ > commitHookPassiveMountEffects node_modules/react-dom/cjs/react-dom-client.development.js:13336:10
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15832:10
+ > recursivelyTraverseReconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15784:8
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15824:10
+
+[2m12:48:14 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:14 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: Canvas is already in use. Chart with ID '1' must be destroyed before the canvas with ID '' can be reused.
+[39m > new Chart node_modules/chart.js/dist/chart.js:5653:18
+ > renderChart node_modules/react-chartjs-2/dist/index.js:84:27
+ > node_modules/react-chartjs-2/dist/index.js:148:8
+ > Object.react_stack_bottom_frame node_modules/react-dom/cjs/react-dom-client.development.js:25989:19
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > commitHookEffectListMount node_modules/react-dom/cjs/react-dom-client.development.js:13249:28
+ > commitHookPassiveMountEffects node_modules/react-dom/cjs/react-dom-client.development.js:13336:10
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15832:10
+ > recursivelyTraverseReconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15784:8
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15824:10
+
+[2m12:48:14 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:14 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: Canvas is already in use. Chart with ID '2' must be destroyed before the canvas with ID '' can be reused.
+[39m > new Chart node_modules/chart.js/dist/chart.js:5653:18
+ > renderChart node_modules/react-chartjs-2/dist/index.js:84:27
+ > node_modules/react-chartjs-2/dist/index.js:148:8
+ > Object.react_stack_bottom_frame node_modules/react-dom/cjs/react-dom-client.development.js:25989:19
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > commitHookEffectListMount node_modules/react-dom/cjs/react-dom-client.development.js:13249:28
+ > commitHookPassiveMountEffects node_modules/react-dom/cjs/react-dom-client.development.js:13336:10
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15832:10
+ > recursivelyTraverseReconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15784:8
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15824:10
+
+[2m12:48:14 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:15 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: "category" is not a registered scale.
+[39m > Registry._get node_modules/chart.js/dist/chart.js:5096:18
+ > Registry.getScale node_modules/chart.js/dist/chart.js:5049:20
+ > node_modules/chart.js/dist/chart.js:5823:44
+ > each node_modules/chart.js/dist/chunks/helpers.dataset.js:92:19
+ > Chart.buildOrUpdateScales node_modules/chart.js/dist/chart.js:5810:8
+ > Chart._updateScales node_modules/chart.js/dist/chart.js:5962:13
+ > Chart.update node_modules/chart.js/dist/chart.js:5918:13
+ > Chart.<anonymous> node_modules/chart.js/dist/chart.js:5687:47
+ > Chart._doResize node_modules/chart.js/dist/chunks/helpers.dataset.js:602:15
+ > Chart._resize node_modules/chart.js/dist/chart.js:5776:21
+
+[2m12:48:15 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:15 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: "category" is not a registered scale.
+[39m > Registry._get node_modules/chart.js/dist/chart.js:5096:18
+ > Registry.getScale node_modules/chart.js/dist/chart.js:5049:20
+ > node_modules/chart.js/dist/chart.js:5823:44
+ > each node_modules/chart.js/dist/chunks/helpers.dataset.js:92:19
+ > Chart.buildOrUpdateScales node_modules/chart.js/dist/chart.js:5810:8
+ > Chart._updateScales node_modules/chart.js/dist/chart.js:5962:13
+ > Chart.update node_modules/chart.js/dist/chart.js:5918:13
+ > Chart.<anonymous> node_modules/chart.js/dist/chart.js:5687:47
+ > Chart._doResize node_modules/chart.js/dist/chunks/helpers.dataset.js:602:15
+ > Chart._resize node_modules/chart.js/dist/chart.js:5776:21
+
+[2m12:48:15 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:15 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: "arc" is not a registered element.
+[39m > Registry._get node_modules/chart.js/dist/chart.js:5096:18
+ > Registry.getElement node_modules/chart.js/dist/chart.js:5043:20
+ > Chart.buildOrUpdateControllers node_modules/chart.js/dist/chart.js:5894:46
+ > Chart.update node_modules/chart.js/dist/chart.js:5928:36
+ > Chart.<anonymous> node_modules/chart.js/dist/chart.js:5687:47
+ > Chart._doResize node_modules/chart.js/dist/chunks/helpers.dataset.js:602:15
+ > Chart._resize node_modules/chart.js/dist/chart.js:5776:21
+ > Chart.resize node_modules/chart.js/dist/chart.js:5747:17
+ > attached node_modules/chart.js/dist/chart.js:6311:17
+ > Chart.bindResponsiveEvents node_modules/chart.js/dist/chart.js:6323:12
+
+[2m12:48:15 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:15 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: Canvas is already in use. Chart with ID '0' must be destroyed before the canvas with ID '' can be reused.
+[39m > new Chart node_modules/chart.js/dist/chart.js:5653:18
+ > renderChart node_modules/react-chartjs-2/dist/index.js:84:27
+ > node_modules/react-chartjs-2/dist/index.js:148:8
+ > Object.react_stack_bottom_frame node_modules/react-dom/cjs/react-dom-client.development.js:25989:19
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > commitHookEffectListMount node_modules/react-dom/cjs/react-dom-client.development.js:13249:28
+ > commitHookPassiveMountEffects node_modules/react-dom/cjs/react-dom-client.development.js:13336:10
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15832:10
+ > recursivelyTraverseReconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15784:8
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15824:10
+
+[2m12:48:15 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:15 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: Canvas is already in use. Chart with ID '1' must be destroyed before the canvas with ID '' can be reused.
+[39m > new Chart node_modules/chart.js/dist/chart.js:5653:18
+ > renderChart node_modules/react-chartjs-2/dist/index.js:84:27
+ > node_modules/react-chartjs-2/dist/index.js:148:8
+ > Object.react_stack_bottom_frame node_modules/react-dom/cjs/react-dom-client.development.js:25989:19
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > commitHookEffectListMount node_modules/react-dom/cjs/react-dom-client.development.js:13249:28
+ > commitHookPassiveMountEffects node_modules/react-dom/cjs/react-dom-client.development.js:13336:10
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15832:10
+ > recursivelyTraverseReconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15784:8
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15824:10
+
+[2m12:48:15 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:15 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: Canvas is already in use. Chart with ID '2' must be destroyed before the canvas with ID '' can be reused.
+[39m > new Chart node_modules/chart.js/dist/chart.js:5653:18
+ > renderChart node_modules/react-chartjs-2/dist/index.js:84:27
+ > node_modules/react-chartjs-2/dist/index.js:148:8
+ > Object.react_stack_bottom_frame node_modules/react-dom/cjs/react-dom-client.development.js:25989:19
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > commitHookEffectListMount node_modules/react-dom/cjs/react-dom-client.development.js:13249:28
+ > commitHookPassiveMountEffects node_modules/react-dom/cjs/react-dom-client.development.js:13336:10
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15832:10
+ > recursivelyTraverseReconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15784:8
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15824:10
+
+[2m12:48:15 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:16 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: "category" is not a registered scale.
+[39m > Registry._get node_modules/chart.js/dist/chart.js:5096:18
+ > Registry.getScale node_modules/chart.js/dist/chart.js:5049:20
+ > node_modules/chart.js/dist/chart.js:5823:44
+ > each node_modules/chart.js/dist/chunks/helpers.dataset.js:92:19
+ > Chart.buildOrUpdateScales node_modules/chart.js/dist/chart.js:5810:8
+ > Chart._updateScales node_modules/chart.js/dist/chart.js:5962:13
+ > Chart.update node_modules/chart.js/dist/chart.js:5918:13
+ > Chart.<anonymous> node_modules/chart.js/dist/chart.js:5687:47
+ > Chart._doResize node_modules/chart.js/dist/chunks/helpers.dataset.js:602:15
+ > Chart._resize node_modules/chart.js/dist/chart.js:5776:21
+
+[2m12:48:16 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:16 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: "category" is not a registered scale.
+[39m > Registry._get node_modules/chart.js/dist/chart.js:5096:18
+ > Registry.getScale node_modules/chart.js/dist/chart.js:5049:20
+ > node_modules/chart.js/dist/chart.js:5823:44
+ > each node_modules/chart.js/dist/chunks/helpers.dataset.js:92:19
+ > Chart.buildOrUpdateScales node_modules/chart.js/dist/chart.js:5810:8
+ > Chart._updateScales node_modules/chart.js/dist/chart.js:5962:13
+ > Chart.update node_modules/chart.js/dist/chart.js:5918:13
+ > Chart.<anonymous> node_modules/chart.js/dist/chart.js:5687:47
+ > Chart._doResize node_modules/chart.js/dist/chunks/helpers.dataset.js:602:15
+ > Chart._resize node_modules/chart.js/dist/chart.js:5776:21
+
+[2m12:48:16 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:16 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: "arc" is not a registered element.
+[39m > Registry._get node_modules/chart.js/dist/chart.js:5096:18
+ > Registry.getElement node_modules/chart.js/dist/chart.js:5043:20
+ > Chart.buildOrUpdateControllers node_modules/chart.js/dist/chart.js:5894:46
+ > Chart.update node_modules/chart.js/dist/chart.js:5928:36
+ > Chart.<anonymous> node_modules/chart.js/dist/chart.js:5687:47
+ > Chart._doResize node_modules/chart.js/dist/chunks/helpers.dataset.js:602:15
+ > Chart._resize node_modules/chart.js/dist/chart.js:5776:21
+ > Chart.resize node_modules/chart.js/dist/chart.js:5747:17
+ > attached node_modules/chart.js/dist/chart.js:6311:17
+ > Chart.bindResponsiveEvents node_modules/chart.js/dist/chart.js:6323:12
+
+[2m12:48:16 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:16 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: Canvas is already in use. Chart with ID '0' must be destroyed before the canvas with ID '' can be reused.
+[39m > new Chart node_modules/chart.js/dist/chart.js:5653:18
+ > renderChart node_modules/react-chartjs-2/dist/index.js:84:27
+ > node_modules/react-chartjs-2/dist/index.js:148:8
+ > Object.react_stack_bottom_frame node_modules/react-dom/cjs/react-dom-client.development.js:25989:19
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > commitHookEffectListMount node_modules/react-dom/cjs/react-dom-client.development.js:13249:28
+ > commitHookPassiveMountEffects node_modules/react-dom/cjs/react-dom-client.development.js:13336:10
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15832:10
+ > recursivelyTraverseReconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15784:8
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15824:10
+
+[2m12:48:16 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:16 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: Canvas is already in use. Chart with ID '1' must be destroyed before the canvas with ID '' can be reused.
+[39m > new Chart node_modules/chart.js/dist/chart.js:5653:18
+ > renderChart node_modules/react-chartjs-2/dist/index.js:84:27
+ > node_modules/react-chartjs-2/dist/index.js:148:8
+ > Object.react_stack_bottom_frame node_modules/react-dom/cjs/react-dom-client.development.js:25989:19
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > commitHookEffectListMount node_modules/react-dom/cjs/react-dom-client.development.js:13249:28
+ > commitHookPassiveMountEffects node_modules/react-dom/cjs/react-dom-client.development.js:13336:10
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15832:10
+ > recursivelyTraverseReconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15784:8
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15824:10
+
+[2m12:48:16 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:16 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: Canvas is already in use. Chart with ID '2' must be destroyed before the canvas with ID '' can be reused.
+[39m > new Chart node_modules/chart.js/dist/chart.js:5653:18
+ > renderChart node_modules/react-chartjs-2/dist/index.js:84:27
+ > node_modules/react-chartjs-2/dist/index.js:148:8
+ > Object.react_stack_bottom_frame node_modules/react-dom/cjs/react-dom-client.development.js:25989:19
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > commitHookEffectListMount node_modules/react-dom/cjs/react-dom-client.development.js:13249:28
+ > commitHookPassiveMountEffects node_modules/react-dom/cjs/react-dom-client.development.js:13336:10
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15832:10
+ > recursivelyTraverseReconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15784:8
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15824:10
+
+[2m12:48:16 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:17 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: "category" is not a registered scale.
+[39m > Registry._get node_modules/chart.js/dist/chart.js:5096:18
+ > Registry.getScale node_modules/chart.js/dist/chart.js:5049:20
+ > node_modules/chart.js/dist/chart.js:5823:44
+ > each node_modules/chart.js/dist/chunks/helpers.dataset.js:92:19
+ > Chart.buildOrUpdateScales node_modules/chart.js/dist/chart.js:5810:8
+ > Chart._updateScales node_modules/chart.js/dist/chart.js:5962:13
+ > Chart.update node_modules/chart.js/dist/chart.js:5918:13
+ > Chart.<anonymous> node_modules/chart.js/dist/chart.js:5687:47
+ > Chart._doResize node_modules/chart.js/dist/chunks/helpers.dataset.js:602:15
+ > Chart._resize node_modules/chart.js/dist/chart.js:5776:21
+
+[2m12:48:17 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:17 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: "category" is not a registered scale.
+[39m > Registry._get node_modules/chart.js/dist/chart.js:5096:18
+ > Registry.getScale node_modules/chart.js/dist/chart.js:5049:20
+ > node_modules/chart.js/dist/chart.js:5823:44
+ > each node_modules/chart.js/dist/chunks/helpers.dataset.js:92:19
+ > Chart.buildOrUpdateScales node_modules/chart.js/dist/chart.js:5810:8
+ > Chart._updateScales node_modules/chart.js/dist/chart.js:5962:13
+ > Chart.update node_modules/chart.js/dist/chart.js:5918:13
+ > Chart.<anonymous> node_modules/chart.js/dist/chart.js:5687:47
+ > Chart._doResize node_modules/chart.js/dist/chunks/helpers.dataset.js:602:15
+ > Chart._resize node_modules/chart.js/dist/chart.js:5776:21
+
+[2m12:48:17 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:17 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: "arc" is not a registered element.
+[39m > Registry._get node_modules/chart.js/dist/chart.js:5096:18
+ > Registry.getElement node_modules/chart.js/dist/chart.js:5043:20
+ > Chart.buildOrUpdateControllers node_modules/chart.js/dist/chart.js:5894:46
+ > Chart.update node_modules/chart.js/dist/chart.js:5928:36
+ > Chart.<anonymous> node_modules/chart.js/dist/chart.js:5687:47
+ > Chart._doResize node_modules/chart.js/dist/chunks/helpers.dataset.js:602:15
+ > Chart._resize node_modules/chart.js/dist/chart.js:5776:21
+ > Chart.resize node_modules/chart.js/dist/chart.js:5747:17
+ > attached node_modules/chart.js/dist/chart.js:6311:17
+ > Chart.bindResponsiveEvents node_modules/chart.js/dist/chart.js:6323:12
+
+[2m12:48:17 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:17 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: Canvas is already in use. Chart with ID '0' must be destroyed before the canvas with ID '' can be reused.
+[39m > new Chart node_modules/chart.js/dist/chart.js:5653:18
+ > renderChart node_modules/react-chartjs-2/dist/index.js:84:27
+ > node_modules/react-chartjs-2/dist/index.js:148:8
+ > Object.react_stack_bottom_frame node_modules/react-dom/cjs/react-dom-client.development.js:25989:19
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > commitHookEffectListMount node_modules/react-dom/cjs/react-dom-client.development.js:13249:28
+ > commitHookPassiveMountEffects node_modules/react-dom/cjs/react-dom-client.development.js:13336:10
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15832:10
+ > recursivelyTraverseReconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15784:8
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15824:10
+
+[2m12:48:17 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:17 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: Canvas is already in use. Chart with ID '1' must be destroyed before the canvas with ID '' can be reused.
+[39m > new Chart node_modules/chart.js/dist/chart.js:5653:18
+ > renderChart node_modules/react-chartjs-2/dist/index.js:84:27
+ > node_modules/react-chartjs-2/dist/index.js:148:8
+ > Object.react_stack_bottom_frame node_modules/react-dom/cjs/react-dom-client.development.js:25989:19
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > commitHookEffectListMount node_modules/react-dom/cjs/react-dom-client.development.js:13249:28
+ > commitHookPassiveMountEffects node_modules/react-dom/cjs/react-dom-client.development.js:13336:10
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15832:10
+ > recursivelyTraverseReconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15784:8
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15824:10
+
+[2m12:48:17 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:17 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: Canvas is already in use. Chart with ID '2' must be destroyed before the canvas with ID '' can be reused.
+[39m > new Chart node_modules/chart.js/dist/chart.js:5653:18
+ > renderChart node_modules/react-chartjs-2/dist/index.js:84:27
+ > node_modules/react-chartjs-2/dist/index.js:148:8
+ > Object.react_stack_bottom_frame node_modules/react-dom/cjs/react-dom-client.development.js:25989:19
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > commitHookEffectListMount node_modules/react-dom/cjs/react-dom-client.development.js:13249:28
+ > commitHookPassiveMountEffects node_modules/react-dom/cjs/react-dom-client.development.js:13336:10
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15832:10
+ > recursivelyTraverseReconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15784:8
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15824:10
+
+[2m12:48:17 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:55 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: "category" is not a registered scale.
+[39m > Registry._get node_modules/chart.js/dist/chart.js:5096:18
+ > Registry.getScale node_modules/chart.js/dist/chart.js:5049:20
+ > node_modules/chart.js/dist/chart.js:5823:44
+ > each node_modules/chart.js/dist/chunks/helpers.dataset.js:92:19
+ > Chart.buildOrUpdateScales node_modules/chart.js/dist/chart.js:5810:8
+ > Chart._updateScales node_modules/chart.js/dist/chart.js:5962:13
+ > Chart.update node_modules/chart.js/dist/chart.js:5918:13
+ > Chart.<anonymous> node_modules/chart.js/dist/chart.js:5687:47
+ > Chart._doResize node_modules/chart.js/dist/chunks/helpers.dataset.js:602:15
+ > Chart._resize node_modules/chart.js/dist/chart.js:5776:21
+
+[2m12:48:55 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:55 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: "category" is not a registered scale.
+[39m > Registry._get node_modules/chart.js/dist/chart.js:5096:18
+ > Registry.getScale node_modules/chart.js/dist/chart.js:5049:20
+ > node_modules/chart.js/dist/chart.js:5823:44
+ > each node_modules/chart.js/dist/chunks/helpers.dataset.js:92:19
+ > Chart.buildOrUpdateScales node_modules/chart.js/dist/chart.js:5810:8
+ > Chart._updateScales node_modules/chart.js/dist/chart.js:5962:13
+ > Chart.update node_modules/chart.js/dist/chart.js:5918:13
+ > Chart.<anonymous> node_modules/chart.js/dist/chart.js:5687:47
+ > Chart._doResize node_modules/chart.js/dist/chunks/helpers.dataset.js:602:15
+ > Chart._resize node_modules/chart.js/dist/chart.js:5776:21
+
+[2m12:48:55 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:55 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: "arc" is not a registered element.
+[39m > Registry._get node_modules/chart.js/dist/chart.js:5096:18
+ > Registry.getElement node_modules/chart.js/dist/chart.js:5043:20
+ > Chart.buildOrUpdateControllers node_modules/chart.js/dist/chart.js:5894:46
+ > Chart.update node_modules/chart.js/dist/chart.js:5928:36
+ > Chart.<anonymous> node_modules/chart.js/dist/chart.js:5687:47
+ > Chart._doResize node_modules/chart.js/dist/chunks/helpers.dataset.js:602:15
+ > Chart._resize node_modules/chart.js/dist/chart.js:5776:21
+ > Chart.resize node_modules/chart.js/dist/chart.js:5747:17
+ > attached node_modules/chart.js/dist/chart.js:6311:17
+ > Chart.bindResponsiveEvents node_modules/chart.js/dist/chart.js:6323:12
+
+[2m12:48:55 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:55 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: Canvas is already in use. Chart with ID '0' must be destroyed before the canvas with ID '' can be reused.
+[39m > new Chart node_modules/chart.js/dist/chart.js:5653:18
+ > renderChart node_modules/react-chartjs-2/dist/index.js:84:27
+ > node_modules/react-chartjs-2/dist/index.js:148:8
+ > Object.react_stack_bottom_frame node_modules/react-dom/cjs/react-dom-client.development.js:25989:19
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > commitHookEffectListMount node_modules/react-dom/cjs/react-dom-client.development.js:13249:28
+ > commitHookPassiveMountEffects node_modules/react-dom/cjs/react-dom-client.development.js:13336:10
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15832:10
+ > recursivelyTraverseReconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15784:8
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15824:10
+
+[2m12:48:55 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:55 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: Canvas is already in use. Chart with ID '1' must be destroyed before the canvas with ID '' can be reused.
+[39m > new Chart node_modules/chart.js/dist/chart.js:5653:18
+ > renderChart node_modules/react-chartjs-2/dist/index.js:84:27
+ > node_modules/react-chartjs-2/dist/index.js:148:8
+ > Object.react_stack_bottom_frame node_modules/react-dom/cjs/react-dom-client.development.js:25989:19
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > commitHookEffectListMount node_modules/react-dom/cjs/react-dom-client.development.js:13249:28
+ > commitHookPassiveMountEffects node_modules/react-dom/cjs/react-dom-client.development.js:13336:10
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15832:10
+ > recursivelyTraverseReconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15784:8
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15824:10
+
+[2m12:48:55 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:55 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: Canvas is already in use. Chart with ID '2' must be destroyed before the canvas with ID '' can be reused.
+[39m > new Chart node_modules/chart.js/dist/chart.js:5653:18
+ > renderChart node_modules/react-chartjs-2/dist/index.js:84:27
+ > node_modules/react-chartjs-2/dist/index.js:148:8
+ > Object.react_stack_bottom_frame node_modules/react-dom/cjs/react-dom-client.development.js:25989:19
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > commitHookEffectListMount node_modules/react-dom/cjs/react-dom-client.development.js:13249:28
+ > commitHookPassiveMountEffects node_modules/react-dom/cjs/react-dom-client.development.js:13336:10
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15832:10
+ > recursivelyTraverseReconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15784:8
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15824:10
+
+[2m12:48:55 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
